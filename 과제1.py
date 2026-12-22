@@ -12,7 +12,7 @@ weight = float(input('체중(kg)을 입력하시오: '))
 height = float(input('신장(cm)을 입력하시오: '))
 height = height / 100
 BMI = weight / height**2
-print('BMI:', BMI)
+print('BMI: %.2f' % BMI)
 
 # 종합학습
 a = float(input('첫 번째 값을 입력하시오: '))
