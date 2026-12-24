@@ -1,5 +1,4 @@
 # 마을 그리기
-
 import turtle
 t = turtle.Turtle()
 t.shape('turtle')
