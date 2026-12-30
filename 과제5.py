@@ -39,7 +39,6 @@ if start == 500:
             hit = hit + 1
         elif swing == pitch:
             print('홈런이다.\n')
-            hit = hit + 1
             homerun = homerun + 1
         else:
             print('헛스윙이다.\n')
